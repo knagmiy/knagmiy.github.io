@@ -10,6 +10,10 @@ The Japanese Government (MEXT) Scholarship is offered by Japan's Ministry of Edu
 
 Below are past math exams, along with my handwritten solutions. For current application details, see [Study in Japan](https://www.studyinjapan.go.jp/en/) or contact the Japanese embassy in your country.
 
+**Cheat sheet**
+
+[MEXT Math Cheat Sheet](/assets/mext/mext-cheat-sheet.pdf)
+
 **Math A**
 
 - [2025](/assets/mext/mext-math-a-2025.pdf), [solutions](/assets/mext/sol-mext-math-a-2025.pdf)
