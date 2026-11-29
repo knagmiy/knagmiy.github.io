@@ -13,7 +13,6 @@ Below are past math exams, along with my handwritten solutions. For current appl
 <a href="/assets/mext/mext-cheat-sheet.pdf"><strong>MEXT Math Cheat Sheet</strong></a>
 
 **Math A**
-**Math A**
 
 - [2025](/assets/mext/mext-math-a-2025.pdf), [solutions](/assets/mext/sol-mext-math-a-2025.pdf)
 - [2024](/assets/mext/mext-math-a-2024.pdf)
