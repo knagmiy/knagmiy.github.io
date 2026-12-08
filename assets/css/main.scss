@@ -26,12 +26,12 @@
 
 /* ---- Custom overrides ---- */
 :root {
-  --global-theme-color: #1f4e9c;
-  --global-hover-color: #1f4e9c;
+  --global-theme-color: #000000;
+  --global-hover-color: #808080;
 }
 html[data-theme="dark"] {
-  --global-theme-color: #6fa8ff;
-  --global-hover-color: #6fa8ff;
+  --global-theme-color: #ffffff;
+  --global-hover-color: #aaaaaa;
 }
 
 .profile .more-info {
@@ -67,4 +67,8 @@ article a:hover {
 
 .post-title {
   font-size: 1.75rem;
+}
+
+.navbar .nav-item:not(.active) .nav-link {
+  color: #808080;
 }
