@@ -47,3 +47,20 @@ html[data-theme="dark"] {
 
 .post-title .font-weight-bold,
 .navbar-brand .font-weight-bold { font-weight: inherit !important; }
+
+body {
+  font-family: 'Barlow', sans-serif;
+  font-weight: 300;
+}
+
+article a {
+  color: var(--global-text-color);
+  text-decoration: none;
+  border-bottom: 1px dotted #aaa;
+}
+
+article a:hover {
+  color: var(--global-text-color);
+  text-decoration: none;
+  border-bottom: 1px solid #808080;
+}
