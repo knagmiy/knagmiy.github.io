@@ -76,3 +76,11 @@ article a:hover {
 .navbar.navbar-light .navbar-nav .nav-item:not(.active) .nav-link:hover {
   color: var(--global-text-color);
 }
+
+.profile .more-info a {
+  color: var(--global-text-color-light);
+}
+
+.profile .more-info a:hover {
+  color: var(--global-text-color-light);
+}
