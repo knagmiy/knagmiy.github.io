@@ -84,3 +84,22 @@ article a:hover {
 .profile .more-info a:hover {
   color: var(--global-text-color-light);
 }
+
+.mext-table,
+.mext-table thead,
+.mext-table tbody,
+.mext-table tr,
+.mext-table th,
+.mext-table td {
+  border: none !important;
+  background: transparent !important;
+}
+.mext-table th,
+.mext-table td {
+  text-align: left;
+  padding: 0.25rem 0.5rem;
+}
+.mext-table th:first-child,
+.mext-table td:first-child {
+  padding-left: 0;
+}
