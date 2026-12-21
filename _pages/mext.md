@@ -11,6 +11,8 @@ The Japanese Government (MEXT) Scholarship is offered by Japan's Ministry of Edu
 Below are past math exams, along with my handwritten solutions. For current application details, see [Study in Japan](https://www.studyinjapan.go.jp/en/) or contact the Japanese embassy in your country.
 
 [MEXT Math Cheat Sheet](/assets/mext/mext-cheat-sheet.pdf)
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;" markdown="1">
+<div markdown="1">
 
 **Math A**
 
@@ -25,11 +27,14 @@ Below are past math exams, along with my handwritten solutions. For current appl
 - [2015](/assets/mext/mext-math-a-2015.pdf), [solutions](/assets/mext/sol-mext-math-a-2015.pdf)
 - [2014](/assets/mext/mext-math-a-2014.pdf), [solutions](/assets/mext/sol-mext-math-a-2014.pdf)
 - [2013](/assets/mext/mext-math-a-2013.pdf)
-- [2012](/assets/mext/mext-math-a-2012.pdf) 
-- [2010](/assets/mext/mext-math-a-2010.pdf) 
+- [2012](/assets/mext/mext-math-a-2012.pdf)
+- [2010](/assets/mext/mext-math-a-2010.pdf)
 - [2009](/assets/mext/mext-math-a-2009.pdf)
-- [2008](/assets/mext/mext-math-a-2008.pdf) 
+- [2008](/assets/mext/mext-math-a-2008.pdf)
 - [2007](/assets/mext/mext-math-a-2007.pdf), [solutions](/assets/mext/sol-mext-math-a-2007.pdf)
+
+</div>
+<div markdown="1">
 
 **Math B**
 
@@ -49,6 +54,9 @@ Below are past math exams, along with my handwritten solutions. For current appl
 - [2009](/assets/mext/mext-math-b-2009.pdf), [solutions](/assets/mext/sol-mext-math-b-2009.pdf)
 - [2008](/assets/mext/mext-math-b-2008.pdf), [solutions](/assets/mext/sol-mext-math-b-2008.pdf)
 - [2007](/assets/mext/mext-math-b-2007.pdf), [solutions](/assets/mext/sol-mext-math-b-2007.pdf)
+
+</div>
+</div>
 
 <!--
 **Tutoring**
