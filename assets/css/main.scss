@@ -84,6 +84,9 @@ article a:hover {
 .profile .more-info a:hover {
   color: var(--global-text-color-light);
 }
+.mext-table {
+  width: auto !important;
+}
 
 .mext-table,
 .mext-table thead,
@@ -97,9 +100,7 @@ article a:hover {
 .mext-table th,
 .mext-table td {
   text-align: left;
-  padding: 0.25rem 0.5rem;
-}
-.mext-table th:first-child,
-.mext-table td:first-child {
-  padding-left: 0;
+  // Spacing: top, right, bottom, left.
+  // The right value (2rem) is the gap between columns; increase or decrease it to change the space.
+  padding: 0.25rem 2rem 0.25rem 0;
 }
