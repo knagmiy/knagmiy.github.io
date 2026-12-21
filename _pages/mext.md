@@ -29,7 +29,7 @@ Below are past math exams, along with my handwritten solutions. For current appl
 - [2010](/assets/mext/mext-math-a-2010.pdf) 
 - [2009](/assets/mext/mext-math-a-2009.pdf)
 - [2008](/assets/mext/mext-math-a-2008.pdf) 
-- [2007](/assets/mext/mext-math-a-2007.pdf)
+- [2007](/assets/mext/mext-math-a-2007.pdf), [solutions](/assets/mext/sol-mext-math-a-2007.pdf)
 
 **Math B**
 
