@@ -100,7 +100,6 @@ article a:hover {
 .mext-table th,
 .mext-table td {
   text-align: left;
-  // Spacing: top, right, bottom, left.
-  // The right value (2rem) is the gap between columns; increase or decrease it to change the space.
-  padding: 0.25rem 2.5rem 0.25rem 0;
+  border: 1px solid #555 !important;
+  padding: 7px 12px;
 }
