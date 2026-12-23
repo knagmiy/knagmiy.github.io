@@ -12,26 +12,19 @@ Below are past math exams, along with my handwritten solutions. For current appl
 
 [MEXT Math Cheat Sheet](/assets/mext/mext-cheat-sheet.pdf)
 
+{% assign years = "2025 2024 2023 2020 2019 2018 2017 2016 2015 2014 2013 2012 2010 2009 2008 2007" | split: " " %}
+{% assign a_solutions = "2025 2024 2020 2019 2018 2017 2016 2015 2014 2008 2007" | split: " " %}
+{% assign b_solutions = "2025 2024 2023 2020 2019 2018 2017 2016 2015 2014 2013 2012 2010 2009 2008 2007" | split: " " %}
+
 | Year | Math A | Math B |
 |---|---|---|
-| 2025 | [exam](/assets/mext/mext-math-a-2025.pdf), [solutions](/assets/mext/sol-mext-math-a-2025.pdf) | [exam](/assets/mext/mext-math-b-2025.pdf), [solutions](/assets/mext/sol-mext-math-b-2025.pdf) |
-| 2024 | [exam](/assets/mext/mext-math-a-2024.pdf), [solutions](/assets/mext/sol-mext-math-a-2024.pdf) | [exam](/assets/mext/mext-math-b-2024.pdf), [solutions](/assets/mext/sol-mext-math-b-2024.pdf) |
-| 2023 | [exam](/assets/mext/mext-math-a-2023.pdf) | [exam](/assets/mext/mext-math-b-2023.pdf), [solutions](/assets/mext/sol-mext-math-b-2023.pdf) |
-| 2020 | [exam](/assets/mext/mext-math-a-2020.pdf), [solutions](/assets/mext/sol-mext-math-a-2020.pdf) | [exam](/assets/mext/mext-math-b-2020.pdf), [solutions](/assets/mext/sol-mext-math-b-2020.pdf) |
-| 2019 | [exam](/assets/mext/mext-math-a-2019.pdf), [solutions](/assets/mext/sol-mext-math-a-2019.pdf) | [exam](/assets/mext/mext-math-b-2019.pdf), [solutions](/assets/mext/sol-mext-math-b-2019.pdf) |
-| 2018 | [exam](/assets/mext/mext-math-a-2018.pdf), [solutions](/assets/mext/sol-mext-math-a-2018.pdf) | [exam](/assets/mext/mext-math-b-2018.pdf), [solutions](/assets/mext/sol-mext-math-b-2018.pdf) |
-| 2017 | [exam](/assets/mext/mext-math-a-2017.pdf), [solutions](/assets/mext/sol-mext-math-a-2017.pdf) | [exam](/assets/mext/mext-math-b-2017.pdf), [solutions](/assets/mext/sol-mext-math-b-2017.pdf) |
-| 2016 | [exam](/assets/mext/mext-math-a-2016.pdf), [solutions](/assets/mext/sol-mext-math-a-2016.pdf) | [exam](/assets/mext/mext-math-b-2016.pdf), [solutions](/assets/mext/sol-mext-math-b-2016.pdf) |
-| 2015 | [exam](/assets/mext/mext-math-a-2015.pdf), [solutions](/assets/mext/sol-mext-math-a-2015.pdf) | [exam](/assets/mext/mext-math-b-2015.pdf), [solutions](/assets/mext/sol-mext-math-b-2015.pdf) |
-| 2014 | [exam](/assets/mext/mext-math-a-2014.pdf), [solutions](/assets/mext/sol-mext-math-a-2014.pdf) | [exam](/assets/mext/mext-math-b-2014.pdf), [solutions](/assets/mext/sol-mext-math-b-2014.pdf) |
-| 2013 | [exam](/assets/mext/mext-math-a-2013.pdf) | [exam](/assets/mext/mext-math-b-2013.pdf), [solutions](/assets/mext/sol-mext-math-b-2013.pdf) |
-| 2012 | [exam](/assets/mext/mext-math-a-2012.pdf) | [exam](/assets/mext/mext-math-b-2012.pdf), [solutions](/assets/mext/sol-mext-math-b-2012.pdf) |
-| 2010 | [exam](/assets/mext/mext-math-a-2010.pdf) | [exam](/assets/mext/mext-math-b-2010.pdf), [solutions](/assets/mext/sol-mext-math-b-2010.pdf) |
-| 2009 | [exam](/assets/mext/mext-math-a-2009.pdf) | [exam](/assets/mext/mext-math-b-2009.pdf), [solutions](/assets/mext/sol-mext-math-b-2009.pdf) |
-| 2008 | [exam](/assets/mext/mext-math-a-2008.pdf) | [exam](/assets/mext/mext-math-b-2008.pdf), [solutions](/assets/mext/sol-mext-math-b-2008.pdf) |
-| 2007 | [exam](/assets/mext/mext-math-a-2007.pdf), [solutions](/assets/mext/sol-mext-math-a-2007.pdf) | [exam](/assets/mext/mext-math-b-2007.pdf), [solutions](/assets/mext/sol-mext-math-b-2007.pdf) |
+{% for y in years -%}
+| {{ y -}}
+| [exam](/assets/mext/mext-math-a-{{ y }}.pdf){% if a_solutions contains y %}, [solutions](/assets/mext/sol-mext-math-a-{{ y }}.pdf){% endif -%}
+| [exam](/assets/mext/mext-math-b-{{ y }}.pdf){% if b_solutions contains y %}, [solutions](/assets/mext/sol-mext-math-b-{{ y }}.pdf){% endif -%}
+|
+{% endfor -%}
 {: .mext-table}
-
 
 <!--
 **Tutoring**
