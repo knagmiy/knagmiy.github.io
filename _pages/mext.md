@@ -21,7 +21,7 @@ Below are past math exams, along with my handwritten solutions. For current appl
 | 2019 | [exam](/assets/mext/mext-math-a-2019.pdf), [solutions](/assets/mext/sol-mext-math-a-2019.pdf) | [exam](/assets/mext/mext-math-b-2019.pdf), [solutions](/assets/mext/sol-mext-math-b-2019.pdf) |
 | 2018 | [exam](/assets/mext/mext-math-a-2018.pdf), [solutions](/assets/mext/sol-mext-math-a-2018.pdf) | [exam](/assets/mext/mext-math-b-2018.pdf), [solutions](/assets/mext/sol-mext-math-b-2018.pdf) |
 | 2017 | [exam](/assets/mext/mext-math-a-2017.pdf), [solutions](/assets/mext/sol-mext-math-a-2017.pdf) | [exam](/assets/mext/mext-math-b-2017.pdf), [solutions](/assets/mext/sol-mext-math-b-2017.pdf) |
-| 2016 | [exam](/assets/mext/mext-math-a-2016.pdf) | [exam](/assets/mext/mext-math-b-2016.pdf), [solutions](/assets/mext/sol-mext-math-b-2016.pdf) |
+| 2016 | [exam](/assets/mext/mext-math-a-2016.pdf), [solutions](/assets/mext/sol-mext-math-a-2016.pdf) | [exam](/assets/mext/mext-math-b-2016.pdf), [solutions](/assets/mext/sol-mext-math-b-2016.pdf) |
 | 2015 | [exam](/assets/mext/mext-math-a-2015.pdf), [solutions](/assets/mext/sol-mext-math-a-2015.pdf) | [exam](/assets/mext/mext-math-b-2015.pdf), [solutions](/assets/mext/sol-mext-math-b-2015.pdf) |
 | 2014 | [exam](/assets/mext/mext-math-a-2014.pdf), [solutions](/assets/mext/sol-mext-math-a-2014.pdf) | [exam](/assets/mext/mext-math-b-2014.pdf), [solutions](/assets/mext/sol-mext-math-b-2014.pdf) |
 | 2013 | [exam](/assets/mext/mext-math-a-2013.pdf) | [exam](/assets/mext/mext-math-b-2013.pdf), [solutions](/assets/mext/sol-mext-math-b-2013.pdf) |
