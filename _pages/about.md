@@ -4,7 +4,7 @@ title: About
 permalink: /
 subtitle:
 
-profile:
+profile_off:
   align: right
   image: prof_pic.jpeg
   image_circular: false
